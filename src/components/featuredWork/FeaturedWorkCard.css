@@ -1,0 +1,108 @@
+.featured-work-card {
+  max-width: 900px;
+  margin: 1.5rem auto 0 auto;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 10px 30px -15px;
+  text-align: left;
+}
+
+.featured-work-inner {
+  display: flex;
+  flex-direction: column;
+}
+
+.featured-work-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.featured-work-badge {
+  font-family: "Google Sans Regular";
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid;
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+}
+
+.featured-work-period {
+  font-family: "Google Sans Regular";
+  font-size: 14px;
+}
+
+.featured-work-title {
+  font-family: "Google Sans Medium";
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 0.9rem 0 0.5rem 0;
+}
+
+.featured-work-summary {
+  font-family: "Google Sans Regular";
+  font-size: 18px;
+  line-height: 1.55;
+  margin: 0 0 0.8rem 0;
+}
+
+.featured-work-points {
+  margin: 0 0 0.9rem 0;
+  padding-left: 1.15rem;
+  font-family: "Google Sans Regular";
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.featured-work-points li {
+  margin-bottom: 0.35rem;
+}
+
+.featured-work-stack {
+  font-family: "Google Sans Regular";
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0 0 1rem 0;
+}
+
+.featured-work-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.featured-work-link {
+  font-family: "Google Sans Medium";
+  font-size: 16px;
+  text-decoration: none;
+  border: 1px solid;
+  border-radius: 8px;
+  padding: 0.45rem 1rem;
+}
+
+.featured-work-link:hover {
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+  .featured-work-card {
+    padding: 1.25rem;
+    margin-top: 1rem;
+  }
+
+  .featured-work-title {
+    font-size: 25px;
+  }
+
+  .featured-work-summary {
+    font-size: 16px;
+  }
+
+  .featured-work-points {
+    font-size: 15px;
+  }
+}
