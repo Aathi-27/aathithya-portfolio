@@ -5,7 +5,7 @@ const settings = {
 
 const seo = {
   "title": "Aathithya Arasu S | AI & Software Engineering",
-  "description": "B.Tech Information Technology student building multimodal RAG, computer vision and data systems.",
+  "description": "B.Tech Information Technology student building AI systems and production web apps, with merged fixes in Black, pytest, Salt and ClickHouse.",
   "og": {
     "title": "Aathithya Arasu S",
     "type": "website",
@@ -17,7 +17,7 @@ const greeting = {
   "title": "Aathithya Arasu S",
   "logo_name": "Aathithya",
   "nickname": "AI / Software Engineering",
-  "subTitle": "I build practical AI systems, from multimodal retrieval and document intelligence to network anomaly detection. B.Tech IT student at St. Joseph's College of Engineering, exploring the intersection of AI and reliable software.",
+  "subTitle": "I build practical AI systems and production web apps, from multimodal retrieval and document intelligence to a live e-commerce store I built and shipped for a client. B.Tech IT student at St. Joseph's College of Engineering.",
   "resumeLink": "/resume",
   "portfolio_repository": "https://github.com/Aathi-27",
   "githubProfile": "https://github.com/Aathi-27"
@@ -122,9 +122,9 @@ const skills = {
       "title": "Engineering & DevOps",
       "fileName": "CloudInfraImg",
       "skills": [
-        "⚡ Learning and applying DevOps practices through my internship",
-        "⚡ Testing Python applications with pytest and GitHub Actions",
-        "⚡ Taking projects from experiments to usable tools, with clear APIs and documentation"
+        "⚡ Building and running containerised services with Docker, Kubernetes and Helm",
+        "⚡ Monitoring systems with Prometheus, VictoriaMetrics and Grafana",
+        "⚡ Testing Python applications with pytest and GitHub Actions"
       ],
       "softwareSkills": [
         {
@@ -147,6 +147,34 @@ const skills = {
           "style": {
             "color": "#0E6BA8"
           }
+        },
+        {
+          "skillName": "Kubernetes",
+          "fontAwesomeClassname": "logos-kubernetes",
+          "style": {
+            "color": "#0E6BA8"
+          }
+        },
+        {
+          "skillName": "Helm",
+          "fontAwesomeClassname": "logos-helm",
+          "style": {
+            "color": "#0E6BA8"
+          }
+        },
+        {
+          "skillName": "Prometheus",
+          "fontAwesomeClassname": "logos-prometheus",
+          "style": {
+            "color": "#0E6BA8"
+          }
+        },
+        {
+          "skillName": "Grafana",
+          "fontAwesomeClassname": "logos-grafana",
+          "style": {
+            "color": "#0E6BA8"
+          }
         }
       ]
     }
@@ -166,7 +194,6 @@ const degrees = {
       "alt_name": "Education",
       "duration": "Expected May 2027",
       "descriptions": [
-        "⚡ CGPA: 8.20 / 10 (resume)",
         "⚡ Focused on software engineering, AI and practical systems development."
       ],
       "website_link": ""
@@ -192,7 +219,7 @@ const experience = {
           "company": "Nokia",
           "company_url": "",
           "logo_path": "cloud_infrastructure.svg",
-          "duration": "Aug 28, 2026 - Present",
+          "duration": "Sep 28, 2026 - Present",
           "location": "India",
           "description": "Learning and applying DevOps practices in a professional engineering environment.",
           "color": "#124191"
@@ -222,9 +249,35 @@ const experience = {
   ]
 };
 
+const featuredWork = {
+  "title": "Selected Work",
+  "subtitle": "A live product I built and handed over to a client.",
+  "items": [
+    {
+      "id": "kurunji-for-you",
+      "badge": "Shipped client work",
+      "period": "2026",
+      "title": "Kurunji for You",
+      "summary": "An e-commerce store for a doctor-run wellness brand, built end to end and handed over to the client. It is live and taking orders today.",
+      "points": [
+        "Product catalogue, cart and guest checkout, with an admin dashboard for products and orders",
+        "Razorpay payment integration and automated order and confirmation emails",
+        "Deployed on a Linux VPS behind Nginx with systemd services, plus a second hosted backup deployment"
+      ],
+      "stack": "Next.js · React · PostgreSQL · Razorpay · Nginx · Ubuntu VPS",
+      "links": [
+        {
+          "label": "kurunjiforyou.in",
+          "url": "https://kurunjiforyou.in"
+        }
+      ]
+    }
+  ]
+};
+
 const projectsHeader = {
   "title": "Projects",
-  "description": "Three systems I have built around multimodal retrieval, document intelligence and network operations. Explore the code and architecture on GitHub.",
+  "description": "Three AI systems I built around multimodal retrieval, document intelligence and network operations, plus a live store I shipped for a client. Explore the code and architecture on GitHub.",
   "avatar_image_path": "projects_image.svg"
 };
 
@@ -266,4 +319,4 @@ const contactPageData = {
   }
 };
 
-export { settings, seo, greeting, socialMediaLinks, skills, competitiveSites, degrees, certifications, experience, projectsHeader, publicationsHeader, publications, contactPageData };
+export { settings, seo, greeting, socialMediaLinks, skills, competitiveSites, degrees, certifications, experience, featuredWork, projectsHeader, publicationsHeader, publications, contactPageData };
