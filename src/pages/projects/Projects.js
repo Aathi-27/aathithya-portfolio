@@ -15,6 +15,7 @@ import {
 import ProjectsData from "../../shared/opensource/projects.json";
 import "./Projects.css";
 import ProjectsImg from "./ProjectsImg";
+import FeaturedWork from "../../containers/featuredWork/FeaturedWork";
 
 class Projects extends Component {
   render() {
@@ -49,6 +50,7 @@ class Projects extends Component {
             </div>
           </Fade>
         </div>
+        <FeaturedWork theme={theme} />
         <div className="repo-cards-div-main">
           {ProjectsData.data.map((repo) => {
             return <GithubRepoCard repo={repo} theme={theme} />;
