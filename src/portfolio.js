@@ -275,9 +275,72 @@ const featuredWork = {
   ]
 };
 
+const projectShowcase = {
+  "title": "Projects",
+  "subtitle": "Things I have built and still maintain. Code and docs are in each repository.",
+  "items": [
+    {
+      "id": "rag-v2",
+      "title": "Multimodal RAG System V2",
+      "description": "Offline retrieval-augmented search across documents, images and audio, designed to run on consumer hardware with no cloud calls.",
+      "stack": ["Python", "FastAPI", "Qdrant", "llama.cpp", "CLIP", "faster-whisper", "React", "TypeScript"],
+      "url": "https://github.com/Aathi-27/Multimodal-Rag-system-V2"
+    },
+    {
+      "id": "tampering",
+      "title": "Multimodal Document Tampering Detection",
+      "description": "Flags altered bank documents by combining PDF structure checks with image and OCR signals, served through an API and a dashboard.",
+      "stack": ["Python", "TensorFlow", "OpenCV", "Tesseract OCR", "FastAPI", "Streamlit", "React"],
+      "url": "https://github.com/Aathi-27/multimodal-document-tampering-detection"
+    },
+    {
+      "id": "telecom-kpi",
+      "title": "Telecom KPI Anomaly Detection",
+      "description": "Detects degrading cell-site KPIs and raises severity-ranked alerts, with interchangeable detectors behind one interface, a CLI, a REST API and a dashboard.",
+      "stack": ["Python", "pandas", "scikit-learn", "FastAPI", "Streamlit", "Click"],
+      "url": "https://github.com/Aathi-27/telecom-kpi-anomaly-detection"
+    },
+    {
+      "id": "project-pulse",
+      "title": "Project Pulse",
+      "description": "Team project management with Kanban boards, task assignment, comments, an activity feed and live updates between two sessions.",
+      "stack": ["Next.js 15", "React 19", "TypeScript", "Prisma", "Socket.IO", "SQLite"],
+      "url": "https://github.com/Aathi-27/project-pulse"
+    },
+    {
+      "id": "bug-time-machine",
+      "title": "Bug Time Machine",
+      "description": "Captures a scrubbed replay capsule when a request crashes, then replays that exact failure locally with one command.",
+      "stack": ["Python", "CLI", "No third-party dependencies"],
+      "url": "https://github.com/Aathi-27/bug-time-machine"
+    },
+    {
+      "id": "helm-gate",
+      "title": "helm-gate",
+      "description": "A Helm chart that declares its own production requirements, and a checker that refuses the chart when the rendered objects do not provide them.",
+      "stack": ["Helm", "Kubernetes", "Python", "Argo CD"],
+      "url": "https://github.com/Aathi-27/helm-gate"
+    },
+    {
+      "id": "readiness",
+      "title": "readiness",
+      "description": "A deployment gate that returns PASS, FAIL, BLOCKED or UNAUTHORISED from a signed policy and the application's own obligation check, knowing nothing about the app it judges.",
+      "stack": ["Python", "CLI", "Signed policies"],
+      "url": "https://github.com/Aathi-27/readiness"
+    },
+    {
+      "id": "kirana10",
+      "title": "Kirana10 Analytics",
+      "description": "Reproduces all ten answers and every chart in the submitted board report for the Kirana10 analytics case, from the six raw CSV files.",
+      "stack": ["Python", "pandas", "NumPy", "Matplotlib"],
+      "url": "https://github.com/Aathi-27/kirana10-analytics"
+    }
+  ]
+};
+
 const projectsHeader = {
   "title": "Projects",
-  "description": "Three AI systems I built around multimodal retrieval, document intelligence and network operations, plus a live store I shipped for a client. Explore the code and architecture on GitHub.",
+  "description": "Systems I have built around retrieval, document intelligence, network operations and deployment tooling, plus a live store I shipped for a client. Code and docs are in each repository.",
   "avatar_image_path": "projects_image.svg"
 };
 
@@ -319,4 +382,4 @@ const contactPageData = {
   }
 };
 
-export { settings, seo, greeting, socialMediaLinks, skills, competitiveSites, degrees, certifications, experience, featuredWork, projectsHeader, publicationsHeader, publications, contactPageData };
+export { settings, seo, greeting, socialMediaLinks, skills, competitiveSites, degrees, certifications, experience, featuredWork, projectShowcase, projectsHeader, publicationsHeader, publications, contactPageData };
